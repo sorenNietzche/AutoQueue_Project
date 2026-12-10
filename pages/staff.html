@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AutoQueue helps customers reserve auto service appointments and monitor vehicle service progress.">
+<title>Mechanics and Bays | AutoQueue</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">AQ</span><span>AUTOQUEUE</span></a>
+<nav aria-label="Main navigation"><a href="../index.html" class="" >Home</a><a href="book.html" class="" >Book</a><a href="schedule.html" class="" >Schedule</a><a href="monitor.html" class="" >Monitor</a><a href="staff.html" class="active" aria-current=page>Staff & Bays</a><a href="records.html" class="" >Records</a><a href="reports.html" class="" >Reports</a><a href="help.html" class="" >Help</a></nav>
+</div></header>
+<main>
+
+<div class="page-intro"><span class="eyebrow" class="eyebrow eyebrow-accent">Operations</span><h1>Mechanics & service bays</h1><p class="lead">A simple view of shop capacity can help staff avoid assigning more work than the team can safely handle.</p></div>
+<section class="grid three">
+<article class="card"><img class="feature-img" src="../images/mechanic.svg" alt="Illustration representing a workshop mechanic"><h2>Alex</h2><span class="pill">General service</span><p>Assigned: AQ-1001 · Bay 1</p><p class="small">Example staff profile. Replace with actual authorized staff information before real deployment.</p></article>
+<article class="card"><img class="feature-img" src="../images/mechanic.svg" alt="Illustration representing a workshop mechanic"><h2>Sam</h2><span class="pill">Brakes & inspection</span><p>Assigned: AQ-1002 · Bay 2</p><p class="small">Example staff profile. Workload should be confirmed by the shop supervisor.</p></article>
+<article class="card"><img class="feature-img" src="../images/mechanic.svg" alt="Illustration representing a workshop mechanic"><h2>Chris</h2><span class="pill">Tires & alignment</span><p>Assigned: AQ-1003 · Bay 3</p><p class="small">Example staff profile. Workload should be confirmed by the shop supervisor.</p></article>
+</section>
+<section class="section card"><h2>Service bay board</h2><div class="table-wrap"><table><thead><tr><th>Bay</th><th>Current vehicle</th><th>Assigned mechanic</th><th>Availability</th></tr></thead><tbody><tr><td>Bay 1</td><td>Toyota Vios</td><td>Alex</td><td><span class="status progress">In use</span></td></tr><tr><td>Bay 2</td><td>Nissan Almera</td><td>Sam</td><td><span class="status waiting">Reserved</span></td></tr><tr><td>Bay 3</td><td>Honda City</td><td>Chris</td><td><span class="status completed">Available after job</span></td></tr></tbody></table></div></section>
+<section class="section notice"><strong>Capacity rule:</strong> A bay is not automatically available just because a booking is scheduled to end. Staff must inspect the actual job status and allow time for cleanup, testing, and unexpected delays.</section>
+
+</main>
+<footer class="site-footer"><div class="footer-inner">
+<div><strong>AUTOQUEUE</strong><p class="small" class="small footer-note">Your service. Your schedule. No waiting in line.</p></div>
+<div><a href="help.html">Help & FAQ</a> · <a href="book.html">Book a service</a><p class="small" class="small footer-note">Front-end student demonstration · Sample data only</p></div>
+</div></footer>
+<script src="../js/app.js" defer></script>
+</body></html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AutoQueue helps customers reserve auto service appointments and monitor vehicle service progress.">
+<title>Help and Contact | AutoQueue</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">AQ</span><span>AUTOQUEUE</span></a>
+<nav aria-label="Main navigation"><a href="../index.html" class="" >Home</a><a href="book.html" class="" >Book</a><a href="schedule.html" class="" >Schedule</a><a href="monitor.html" class="" >Monitor</a><a href="staff.html" class="" >Staff & Bays</a><a href="records.html" class="" >Records</a><a href="reports.html" class="" >Reports</a><a href="help.html" class="active" aria-current=page>Help</a></nav>
+</div></header>
+<main>
+
+<div class="page-intro"><span class="eyebrow" class="eyebrow eyebrow-accent">Customer support</span><h1>Help & contact</h1><p class="lead">Find answers about booking, arrival times, service updates, and the limits of this demonstration.</p></div>
+<section class="card faq"><h2>Frequently asked questions</h2>
+<details open><summary>Does booking guarantee that the shop will start at my selected time?</summary><p>No. A booking request helps the shop plan arrivals, but staff must confirm availability. Earlier jobs, urgent repairs, parts delays, or inspection findings can change the schedule.</p></details>
+<details><summary>Can I see the progress of my vehicle?</summary><p>This prototype shows sample progress cards and lets staff change statuses in the same browser. It does not send live notifications or share updates across devices.</p></details>
+<details><summary>What if I need urgent help?</summary><p>Call the shop directly. A safety-related concern should be reviewed by qualified staff; do not rely on a website appointment slot for emergencies.</p></details>
+<details><summary>Can I cancel or change my appointment online?</summary><p>This demonstration does not include cancellation or rescheduling. Contact the shop so staff can update the schedule.</p></details>
+</section>
+<section class="section grid two"><article class="card"><h2>Contact the shop</h2><p>For this fictional demonstration, use the sample contact details below.</p><p><strong>Phone:</strong> (02) 8123-4567</p><p><strong>Email:</strong> <a href="mailto:hello@autoqueue.example">hello@autoqueue.example</a></p><p class="small">Replace these placeholders with approved contact details if the project is adapted for a real business.</p></article>
+<article class="card"><h2>Send feedback</h2><form id="feedbackForm" action="#" method="get">
+<div><label for="fbname">Name *</label><input id="fbname" name="fbname" type="text" required minlength="2"></div>
+<div><label for="fbemail">Email *</label><input id="fbemail" name="fbemail" type="email" required></div>
+<div><label for="rating">How helpful is the concept? *</label><select id="rating" name="rating" required><option value="">Choose one</option><option>Very helpful</option><option>Helpful</option><option>Needs improvement</option></select></div>
+<div><label for="message">Suggestion *</label><textarea id="message" name="message" required minlength="10" maxlength="500"></textarea></div>
+<button type="submit">Submit feedback (demo)</button><p class="hint">The form validates in your browser but does not send or store feedback.</p>
+</form></article></section>
+<section class="section card"><h2>Reset demonstration data</h2><p>Use this only if you want to restore the original sample appointments saved in this browser.</p><button class="button outline" id="resetDemo" type="button">Restore sample data</button><p id="resetMessage" aria-live="polite" class="small"></p></section>
+
+</main>
+<footer class="site-footer"><div class="footer-inner">
+<div><strong>AUTOQUEUE</strong><p class="small" class="small footer-note">Your service. Your schedule. No waiting in line.</p></div>
+<div><a href="help.html">Help & FAQ</a> · <a href="book.html">Book a service</a><p class="small" class="small footer-note">Front-end student demonstration · Sample data only</p></div>
+</div></footer>
+<script src="../js/app.js" defer></script>
+</body></html>

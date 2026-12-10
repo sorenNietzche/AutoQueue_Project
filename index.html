@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AutoQueue helps customers reserve auto service appointments and monitor vehicle service progress.">
+<title>Home | AutoQueue</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">AQ</span><span>AUTOQUEUE</span></a>
+
+<nav aria-label="Main navigation">
+    <a href="index.html" class="active" aria-current="page">Home</a>
+    <a href="pages/book.html">Book</a>
+    <a href="pages/schedule.html">Schedule</a>
+    <a href="pages/monitor.html">Monitor</a>
+    <a href="pages/staff.html">Staff & Bays</a>
+    <a href="pages/records.html">Records</a>
+    <a href="pages/reports.html">Reports</a>
+    <a href="pages/help.html">Help</a>
+</nav>
+
+</div></header>
+<main>
+
+<section class="hero">
+<div><span class="eyebrow">A smoother workshop experience</span><h1>Skip the line.<br>Book your bay.</h1>
+<p>AutoQueue helps drivers request a service time and lets shop staff organize the day’s workload. Customers can follow a vehicle’s demo service status instead of repeatedly asking at the counter.</p>
+<div class="actions"><a class="button" href="pages/book.html">Book a service</a><a class="button secondary" href="pages/monitor.html">Track service</a></div>
+</div><img class="hero-art" src="images/garage.svg" alt="Illustration of a car inside an organized automotive service bay">
+</section>
+<section class="section"><div class="section-heading"><div><span class="eyebrow" class="eyebrow eyebrow-accent">Workshop snapshot</span><h2>Today at a glance</h2></div><a class="inline-link" href="pages/schedule.html">View schedule →</a></div>
+<div class="grid">
+<article class="card"><div class="stat" id="statTotal">3</div><div class="stat-label">Appointments today</div></article>
+<article class="card"><div class="stat" id="statWaiting">1</div><div class="stat-label">Waiting</div></article>
+<article class="card"><div class="stat" id="statProgress">1</div><div class="stat-label">In progress</div></article>
+<article class="card"><div class="stat" id="statDone">1</div><div class="stat-label">Completed</div></article>
+</div></section>
+<section class="section grid two">
+<article class="card"><img class="feature-img" src="images/booking.svg" alt="Illustration of a digital appointment booking form"><h2>For customers</h2><p>Choose a preferred date and time, describe your vehicle, and submit an appointment request.</p><a class="button" href="pages/book.html">Request an appointment</a></article>
+<article class="card"><img class="feature-img" src="images/monitor.svg" alt="Illustration of a vehicle service progress tracker"><h2>For shop staff</h2><p>Review bookings, check workload, and update each vehicle’s service stage in the demonstration.</p><a class="button" href="pages/monitor.html">Open service monitor</a></article>
+</section>
+<section class="section card"><div class="section-heading"><div><h2>Upcoming workshop queue</h2><p class="small">Sample appointments stored in this browser.</p></div><a href="pages/schedule.html">Full schedule →</a></div>
+<div class="table-wrap"><table><thead><tr><th>Reference</th><th>Time</th><th>Customer</th><th>Vehicle</th><th>Service</th><th>Status</th><th>Bay</th></tr></thead><tbody id="appointmentRows"></tbody></table></div></section>
+<section class="section callout"><h2>Small change, better visit</h2><p>Booking ahead helps the shop plan its capacity. It does not guarantee an exact finish time: inspection findings, parts availability, and unexpected repairs can affect service duration.</p><a href="pages/help.html">Learn how AutoQueue works →</a></section>
+
+</main>
+<footer class="site-footer"><div class="footer-inner">
+<div><strong>AUTOQUEUE</strong><p class="small" class="small footer-note">Your service. Your schedule. No waiting in line.</p></div>
+<div><a href="pages/help.html">Help & FAQ</a> · <a href="pages/book.html">Book a service</a><p class="small" class="small footer-note">Front-end student demonstration · Sample data only</p></div>
+</div></footer>
+<script src="js/app.js" defer></script>
+</body></html>

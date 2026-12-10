@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AutoQueue helps customers reserve auto service appointments and monitor vehicle service progress.">
+<title>Service Monitoring | AutoQueue</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">AQ</span><span>AUTOQUEUE</span></a>
+<nav aria-label="Main navigation"><a href="../index.html" class="" >Home</a><a href="book.html" class="" >Book</a><a href="schedule.html" class="" >Schedule</a><a href="monitor.html" class="active" aria-current=page>Monitor</a><a href="staff.html" class="" >Staff & Bays</a><a href="records.html" class="" >Records</a><a href="reports.html" class="" >Reports</a><a href="help.html" class="" >Help</a></nav>
+</div></header>
+<main>
+
+<div class="page-intro"><span class="eyebrow" class="eyebrow eyebrow-accent">Customer and staff view</span><h1>Vehicle service monitor</h1><p class="lead">See the current stage of each vehicle. Status changes made by staff appear in this browser prototype.</p></div>
+<section class="section"><div class="section-heading"><h2>Current service cards</h2><span class="pill">Demo data</span></div><div id="monitorCards" class="grid two"></div></section>
+<section class="section card"><h2>Staff: update a service status</h2><p class="small">Choose a sample appointment reference and update its progress. No customer notification is sent.</p>
+<form id="statusForm"><div class="form-grid">
+<div><label for="id">Appointment reference</label><select id="id" name="id" required><option>AQ-1001</option><option>AQ-1002</option><option>AQ-1003</option></select></div>
+<div><label for="status">New status</label><select id="status" name="status" required><option>Waiting</option><option>In Progress</option><option>Quality Check</option><option>Completed</option></select></div>
+<div><label for="bay">Service bay</label><select id="bay" name="bay"><option>Unassigned</option><option>Bay 1</option><option>Bay 2</option><option>Bay 3</option></select></div>
+<div><label for="mechanic">Assigned mechanic</label><select id="mechanic" name="mechanic"><option>Unassigned</option><option>Alex</option><option>Sam</option><option>Chris</option></select></div>
+</div><button type="submit">Update demo status</button><div id="statusMessage" aria-live="polite"></div></form></section>
+<section class="section card"><h2>Hear a sample update tone</h2><p>Use the audio control to hear a short locally included notification chime. It does not represent a real message alert.</p><audio controls src="../media/service-update.wav">Your browser does not support the audio element.</audio></section>
+
+</main>
+<footer class="site-footer"><div class="footer-inner">
+<div><strong>AUTOQUEUE</strong><p class="small" class="small footer-note">Your service. Your schedule. No waiting in line.</p></div>
+<div><a href="help.html">Help & FAQ</a> · <a href="book.html">Book a service</a><p class="small" class="small footer-note">Front-end student demonstration · Sample data only</p></div>
+</div></footer>
+<script src="../js/app.js" defer></script>
+</body></html>

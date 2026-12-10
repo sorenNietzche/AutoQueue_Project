@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AutoQueue helps customers reserve auto service appointments and monitor vehicle service progress.">
+<title>Appointment Schedule | AutoQueue</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">AQ</span><span>AUTOQUEUE</span></a>
+<nav aria-label="Main navigation"><a href="../index.html" class="" >Home</a><a href="book.html" class="" >Book</a><a href="schedule.html" class="active" aria-current=page>Schedule</a><a href="monitor.html" class="" >Monitor</a><a href="staff.html" class="" >Staff & Bays</a><a href="records.html" class="" >Records</a><a href="reports.html" class="" >Reports</a><a href="help.html" class="" >Help</a></nav>
+</div></header>
+<main>
+
+<div class="page-intro"><span class="eyebrow" class="eyebrow eyebrow-accent">Shop staff workspace</span><h1>Appointment schedule</h1><p class="lead">Review the daily queue and filter bookings by service status.</p></div>
+<section class="card"><div class="row"><div><h2>Workshop appointments</h2><p class="small">Sample date: December 10, 2026. New bookings appear here in this browser.</p></div><div><label for="scheduleFilter">Filter status</label><select id="scheduleFilter"><option>All</option><option>Waiting</option><option>In Progress</option><option>Quality Check</option><option>Completed</option></select></div></div>
+<div class="table-wrap"><table><thead><tr><th>Date</th><th>Time</th><th>Customer</th><th>Vehicle</th><th>Service</th><th>Status</th><th>Bay</th></tr></thead><tbody id="scheduleRows"></tbody></table></div></section>
+<section class="section grid two"><article class="card"><h2>Scheduling approach</h2><ol><li>Receive a booking request.</li><li>Check the service type and expected duration.</li><li>Confirm capacity with the customer.</li><li>Assign a bay and mechanic.</li></ol></article><article class="card"><h2>Fairness and flexibility</h2><p>Appointments help distribute arrivals, but urgent safety concerns may need staff review. Leave capacity for walk-ins and unexpected jobs rather than promising every requested slot.</p></article></section>
+
+</main>
+<footer class="site-footer"><div class="footer-inner">
+<div><strong>AUTOQUEUE</strong><p class="small" class="small footer-note">Your service. Your schedule. No waiting in line.</p></div>
+<div><a href="help.html">Help & FAQ</a> · <a href="book.html">Book a service</a><p class="small" class="small footer-note">Front-end student demonstration · Sample data only</p></div>
+</div></footer>
+<script src="../js/app.js" defer></script>
+</body></html>

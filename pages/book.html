@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AutoQueue helps customers reserve auto service appointments and monitor vehicle service progress.">
+<title>Book a Service | AutoQueue</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">AQ</span><span>AUTOQUEUE</span></a>
+<nav aria-label="Main navigation"><a href="../index.html" class="" >Home</a><a href="book.html" class="active" aria-current=page>Book</a><a href="schedule.html" class="" >Schedule</a><a href="monitor.html" class="" >Monitor</a><a href="staff.html" class="" >Staff & Bays</a><a href="records.html" class="" >Records</a><a href="reports.html" class="" >Reports</a><a href="help.html" class="" >Help</a></nav>
+</div></header>
+<main>
+
+<div class="page-intro"><span class="eyebrow" class="eyebrow eyebrow-accent">Customer portal</span><h1>Request a service appointment</h1><p class="lead">Share your vehicle details and preferred time. This prototype saves the request in your browser for demonstration purposes.</p></div>
+<div class="page-layout"><section class="card"><h2>Appointment details</h2>
+<form id="bookingForm">
+<div class="form-grid">
+<div><label for="name">Full name *</label><input id="name" name="name" type="text" required minlength="2" autocomplete="name" placeholder="e.g., Jamie Cruz"></div>
+<div><label for="phone">Mobile number *</label><input id="phone" name="phone" type="tel" required pattern="[0-9+() -]{7,18}" title="Enter a valid phone number using 7 to 18 digits or phone symbols." placeholder="09XX XXX XXXX"></div>
+<div><label for="email">Email address *</label><input id="email" name="email" type="email" required autocomplete="email" placeholder="name@example.com"></div>
+<div><label for="vehicle">Vehicle model *</label><input id="vehicle" name="vehicle" type="text" required minlength="2" placeholder="e.g., Toyota Vios"></div>
+<div><label for="plate">Plate number *</label><input id="plate" name="plate" type="text" required minlength="4" maxlength="12" placeholder="ABC 1234"></div>
+<div><label for="service">Service needed *</label><select id="service" name="service" required><option value="">Choose a service</option><option>Oil change</option><option>Brake inspection</option><option>Wheel alignment</option><option>Battery check</option><option>General inspection</option></select></div>
+<div><label for="date">Preferred date *</label><input id="date" name="date" type="date" required min="2026-12-10"></div>
+<div><label for="time">Preferred time *</label><select id="time" name="time" required><option value="">Choose a time</option><option value="08:00">8:00 AM</option><option value="09:00">9:00 AM</option><option value="10:30">10:30 AM</option><option value="13:00">1:00 PM</option><option value="14:30">2:30 PM</option></select></div>
+</div>
+<div><label for="notes">Additional concern (optional)</label><textarea id="notes" name="notes" maxlength="300" placeholder="Describe any sound, warning light, or issue you noticed."></textarea><p class="hint">Do not include sensitive personal or payment information.</p></div>
+<button type="submit">Submit appointment request</button>
+<div id="bookingMessage" aria-live="polite"></div>
+</form></section>
+<aside class="stack"><div class="card"><img class="feature-img" src="../images/booking.svg" alt="Digital service booking illustration"><h2>Before you book</h2><ul><li>Choose the service that best describes your concern.</li><li>Arrive a few minutes before your requested time.</li><li>Bring relevant service records if available.</li></ul></div><div class="notice"><strong>Important:</strong> This is a front-end prototype. It does not check real bay availability, send messages, or confirm a real appointment. Contact the shop for confirmation.</div></aside></div>
+
+</main>
+<footer class="site-footer"><div class="footer-inner">
+<div><strong>AUTOQUEUE</strong><p class="small" class="small footer-note">Your service. Your schedule. No waiting in line.</p></div>
+<div><a href="help.html">Help & FAQ</a> · <a href="book.html">Book a service</a><p class="small" class="small footer-note">Front-end student demonstration · Sample data only</p></div>
+</div></footer>
+<script src="../js/app.js" defer></script>
+</body></html>
