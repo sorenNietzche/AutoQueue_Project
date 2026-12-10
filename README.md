@@ -1,9 +1,4 @@
 # AutoQueue — Automotive Service Scheduling & Monitoring
-
-**Student:** [Your Full Name]  
-**Section:** [Your Section]  
-**Theme:** AutoQueue — a front-end appointment scheduling and service monitoring website for an automotive repair shop.
-
 ## Project purpose
 AutoQueue demonstrates how customers can request an appointment instead of relying only on physical first-come, first-served lining up. Shop staff can review a sample schedule and update a vehicle's service status. The prototype uses HTML, CSS, JavaScript, and browser localStorage.
 
